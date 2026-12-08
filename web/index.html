@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PariVision · Draft odds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <span class="wordmark">PariVision</span>
+    <span class="meta" id="model-meta"></span>
+  </header>
+
+  <main class="main">
+    <section class="intro">
+      <div>
+        <h1>Who wins this draft</h1>
+        <p class="sub" id="intro-sub">Pick five heroes per side and the model gives each team's chance to win</p>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-random" type="button">
+          <svg viewBox="0 0 24 24"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.97a4 4 0 0 0 3.3-1.7l5.45-7.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.97a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.04a4 4 0 0 1-3.3-1.8l-.36-.45"/></svg>
+          Random draft
+        </button>
+        <button class="btn" id="btn-swap" type="button">
+          <svg viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></svg>
+          Swap sides
+        </button>
+        <button class="btn btn-quiet" id="btn-clear" type="button">
+          <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+          Clear
+        </button>
+      </div>
+    </section>
+
+    <section class="board">
+      <div class="team" data-side="r">
+        <div class="team-head">
+          <span class="dot dot-r"></span>
+          <span class="team-name">Radiant</span>
+          <span class="count" id="count-r">0/5</span>
+        </div>
+        <div class="slots" id="slots-r"></div>
+      </div>
+
+      <div class="odds">
+        <div class="odds-side" id="odds-r">
+          <span class="odds-label">Radiant</span>
+          <span class="odds-num"><span id="num-r">50.0</span><span class="pct">%</span></span>
+        </div>
+        <div class="odds-side odds-side-d" id="odds-d">
+          <span class="odds-label">Dire</span>
+          <span class="odds-num"><span id="num-d">50.0</span><span class="pct">%</span></span>
+        </div>
+      </div>
+
+      <div class="team" data-side="d">
+        <div class="team-head team-head-d">
+          <span class="count" id="count-d">0/5</span>
+          <span class="team-name">Dire</span>
+          <span class="dot dot-d"></span>
+        </div>
+        <div class="slots" id="slots-d"></div>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="bar" role="img" id="bar" aria-label="Win chance split">
+        <div class="bar-r" id="bar-r"></div>
+        <div class="bar-d" id="bar-d"></div>
+        <div class="bar-mid"></div>
+      </div>
+      <p class="split-caption" id="split-caption"></p>
+    </section>
+
+    <section class="lower">
+      <div class="card pool">
+        <div class="pool-tools">
+          <label class="search">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="search" type="text" placeholder="Search" autocomplete="off" spellcheck="false">
+            <kbd>/</kbd>
+          </label>
+          <div class="seg" id="filter">
+            <button type="button" data-v="any" class="on">All</button>
+            <button type="button" data-v="str">Strength</button>
+            <button type="button" data-v="agi">Agility</button>
+            <button type="button" data-v="int">Intelligence</button>
+            <button type="button" data-v="all">Universal</button>
+          </div>
+          <div class="seg" id="sort">
+            <button type="button" data-v="name" class="on">A to Z</button>
+            <button type="button" data-v="best">Best pick</button>
+          </div>
+        </div>
+        <p class="picking" id="picking"></p>
+        <div class="grid" id="grid"></div>
+        <p class="empty-note" id="grid-empty" hidden>No hero matches that search</p>
+      </div>
+
+      <aside class="card factors">
+        <h2>What moves the number</h2>
+        <p class="factors-sub">Effect on the win chance, in percentage points</p>
+        <div class="factor-list" id="factors"></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="foot" id="foot"></footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
