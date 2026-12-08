@@ -1,0 +1,5426 @@
+[
+  {
+    "match_id": 9125999549,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Bristleback",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Clockwerk",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Mirana",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125999452,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Zeus",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Winter Wyvern",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Chen",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125999335,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pugna",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125999144,
+    "radiant": [
+      {
+        "hero": "Clinkz",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Monkey King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Zeus",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "mid"
+      },
+      {
+        "hero": "Weaver",
+        "role": "offlane"
+      },
+      {
+        "hero": "Doom",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125998769,
+    "radiant": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Marci",
+        "role": "mid"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Undying",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125998586,
+    "radiant": [
+      {
+        "hero": "Templar Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Phoenix",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earth Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Dragon Knight",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125998562,
+    "radiant": [
+      {
+        "hero": "Medusa",
+        "role": "carry"
+      },
+      {
+        "hero": "Pangolier",
+        "role": "mid"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "offlane"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "soft"
+      },
+      {
+        "hero": "Tiny",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Kez",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125998300,
+    "radiant": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Shadow Fiend",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Weaver",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125998196,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Pangolier",
+        "role": "mid"
+      },
+      {
+        "hero": "Timbersaw",
+        "role": "offlane"
+      },
+      {
+        "hero": "Bounty Hunter",
+        "role": "soft"
+      },
+      {
+        "hero": "Chen",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Mars",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125998138,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Silencer",
+        "role": "mid"
+      },
+      {
+        "hero": "Clockwerk",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Drow Ranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "mid"
+      },
+      {
+        "hero": "Bloodseeker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125998067,
+    "radiant": [
+      {
+        "hero": "Abaddon",
+        "role": "carry"
+      },
+      {
+        "hero": "Lina",
+        "role": "mid"
+      },
+      {
+        "hero": "Slardar",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "mid"
+      },
+      {
+        "hero": "Tusk",
+        "role": "offlane"
+      },
+      {
+        "hero": "Zeus",
+        "role": "soft"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125997912,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Keeper of the Light",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Tinker",
+        "role": "mid"
+      },
+      {
+        "hero": "Underlord",
+        "role": "offlane"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125997517,
+    "radiant": [
+      {
+        "hero": "Mirana",
+        "role": "carry"
+      },
+      {
+        "hero": "Ember Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Silencer",
+        "role": "soft"
+      },
+      {
+        "hero": "Largo",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Drow Ranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125997443,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Clinkz",
+        "role": "mid"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Huskar",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125997417,
+    "radiant": [
+      {
+        "hero": "Magnus",
+        "role": "carry"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "mid"
+      },
+      {
+        "hero": "Razor",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Pangolier",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Sniper",
+        "role": "soft"
+      },
+      {
+        "hero": "Windranger",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125997416,
+    "radiant": [
+      {
+        "hero": "Clinkz",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Ember Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Mirana",
+        "role": "soft"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125997352,
+    "radiant": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "soft"
+      },
+      {
+        "hero": "Jakiro",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Templar Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Pudge",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125997123,
+    "radiant": [
+      {
+        "hero": "Wraith King",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Earth Spirit",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "offlane"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "soft"
+      },
+      {
+        "hero": "Chen",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125996784,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Razor",
+        "role": "offlane"
+      },
+      {
+        "hero": "Invoker",
+        "role": "soft"
+      },
+      {
+        "hero": "Phoenix",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Bloodseeker",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Bounty Hunter",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125996736,
+    "radiant": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Slardar",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "soft"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Templar Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Bristleback",
+        "role": "mid"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "offlane"
+      },
+      {
+        "hero": "Weaver",
+        "role": "soft"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125996440,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Beastmaster",
+        "role": "offlane"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Alchemist",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125996314,
+    "radiant": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Chaos Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Zeus",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Necrophos",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Kunkka",
+        "role": "offlane"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125996214,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Timbersaw",
+        "role": "offlane"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "soft"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Silencer",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125996121,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Earth Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Kez",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Clockwerk",
+        "role": "soft"
+      },
+      {
+        "hero": "Bane",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125996014,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Death Prophet",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Morphling",
+        "role": "carry"
+      },
+      {
+        "hero": "Huskar",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Magnus",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125995839,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Keeper of the Light",
+        "role": "mid"
+      },
+      {
+        "hero": "Slardar",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Lycan",
+        "role": "offlane"
+      },
+      {
+        "hero": "Clockwerk",
+        "role": "soft"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125995609,
+    "radiant": [
+      {
+        "hero": "Morphling",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Phoenix",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Tinker",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Keeper of the Light",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125995495,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Weaver",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Windranger",
+        "role": "offlane"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125995351,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "mid"
+      },
+      {
+        "hero": "Mars",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Lycan",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Io",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125995163,
+    "radiant": [
+      {
+        "hero": "Drow Ranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Weaver",
+        "role": "carry"
+      },
+      {
+        "hero": "Silencer",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Tusk",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125994879,
+    "radiant": [
+      {
+        "hero": "Templar Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Tiny",
+        "role": "soft"
+      },
+      {
+        "hero": "Bane",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125994533,
+    "radiant": [
+      {
+        "hero": "Juggernaut",
+        "role": "carry"
+      },
+      {
+        "hero": "Lion",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Bounty Hunter",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "soft"
+      },
+      {
+        "hero": "Warlock",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125994500,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Bounty Hunter",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Tiny",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Warlock",
+        "role": "soft"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125994424,
+    "radiant": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "soft"
+      },
+      {
+        "hero": "Mirana",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Medusa",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125994356,
+    "radiant": [
+      {
+        "hero": "Drow Ranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Monkey King",
+        "role": "mid"
+      },
+      {
+        "hero": "Viper",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125994086,
+    "radiant": [
+      {
+        "hero": "Juggernaut",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Troll Warlord",
+        "role": "carry"
+      },
+      {
+        "hero": "Broodmother",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Snapfire",
+        "role": "soft"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125993897,
+    "radiant": [
+      {
+        "hero": "Juggernaut",
+        "role": "carry"
+      },
+      {
+        "hero": "Riki",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Alchemist",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Undying",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125993817,
+    "radiant": [
+      {
+        "hero": "Ursa",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Centaur Warrunner",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Tidehunter",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Windranger",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125993805,
+    "radiant": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Batrider",
+        "role": "soft"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125993384,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "mid"
+      },
+      {
+        "hero": "Lycan",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Clinkz",
+        "role": "carry"
+      },
+      {
+        "hero": "Riki",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125993148,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Kunkka",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "soft"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125992680,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Windranger",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Monkey King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125992612,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Batrider",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "soft"
+      },
+      {
+        "hero": "Silencer",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125992567,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Tiny",
+        "role": "mid"
+      },
+      {
+        "hero": "Largo",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Winter Wyvern",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125992501,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Undying",
+        "role": "soft"
+      },
+      {
+        "hero": "Zeus",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125992392,
+    "radiant": [
+      {
+        "hero": "Kez",
+        "role": "carry"
+      },
+      {
+        "hero": "Ember Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Mirana",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lone Druid",
+        "role": "carry"
+      },
+      {
+        "hero": "Kunkka",
+        "role": "mid"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Chen",
+        "role": "jungle"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125992045,
+    "radiant": [
+      {
+        "hero": "Vengeful Spirit",
+        "role": "carry"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "mid"
+      },
+      {
+        "hero": "Mars",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lich",
+        "role": "soft"
+      },
+      {
+        "hero": "Warlock",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lycan",
+        "role": "carry"
+      },
+      {
+        "hero": "Marci",
+        "role": "mid"
+      },
+      {
+        "hero": "Broodmother",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125992035,
+    "radiant": [
+      {
+        "hero": "Bloodseeker",
+        "role": "carry"
+      },
+      {
+        "hero": "Alchemist",
+        "role": "mid"
+      },
+      {
+        "hero": "Slardar",
+        "role": "offlane"
+      },
+      {
+        "hero": "Largo",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Juggernaut",
+        "role": "carry"
+      },
+      {
+        "hero": "Zeus",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Pugna",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125992030,
+    "radiant": [
+      {
+        "hero": "Shadow Fiend",
+        "role": "carry"
+      },
+      {
+        "hero": "Lycan",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Warlock",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Winter Wyvern",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125991798,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Tinker",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Dark Seer",
+        "role": "offlane"
+      },
+      {
+        "hero": "Undying",
+        "role": "soft"
+      },
+      {
+        "hero": "Rubick",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125991621,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Meepo",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "soft"
+      },
+      {
+        "hero": "Jakiro",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Morphling",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Mars",
+        "role": "offlane"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "soft"
+      },
+      {
+        "hero": "Tusk",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125991573,
+    "radiant": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Dragon Knight",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Silencer",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125991555,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Bristleback",
+        "role": "offlane"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "soft"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Broodmother",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Snapfire",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125991540,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Rubick",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Silencer",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Timbersaw",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Mirana",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125991502,
+    "radiant": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earth Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Zeus",
+        "role": "mid"
+      },
+      {
+        "hero": "Lycan",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Techies",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125991431,
+    "radiant": [
+      {
+        "hero": "Troll Warlord",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Drow Ranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Visage",
+        "role": "offlane"
+      },
+      {
+        "hero": "Treant Protector",
+        "role": "soft"
+      },
+      {
+        "hero": "Jakiro",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125991249,
+    "radiant": [
+      {
+        "hero": "Broodmother",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Visage",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Morphling",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Tusk",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125991051,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Bristleback",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125990902,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lich",
+        "role": "soft"
+      },
+      {
+        "hero": "Oracle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Sniper",
+        "role": "soft"
+      },
+      {
+        "hero": "Death Prophet",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125990575,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Leshrac",
+        "role": "carry"
+      },
+      {
+        "hero": "Monkey King",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "soft"
+      },
+      {
+        "hero": "Io",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125990532,
+    "radiant": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Visage",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Omniknight",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125990438,
+    "radiant": [
+      {
+        "hero": "Muerta",
+        "role": "carry"
+      },
+      {
+        "hero": "Monkey King",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Invoker",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125990292,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Lion",
+        "role": "mid"
+      },
+      {
+        "hero": "Timbersaw",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Tusk",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125989804,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Necrophos",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Brewmaster",
+        "role": "offlane"
+      },
+      {
+        "hero": "Silencer",
+        "role": "soft"
+      },
+      {
+        "hero": "Winter Wyvern",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125989583,
+    "radiant": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Io",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125989133,
+    "radiant": [
+      {
+        "hero": "Ursa",
+        "role": "carry"
+      },
+      {
+        "hero": "Huskar",
+        "role": "mid"
+      },
+      {
+        "hero": "Death Prophet",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Phoenix",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Templar Assassin",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Magnus",
+        "role": "soft"
+      },
+      {
+        "hero": "Silencer",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125989131,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Chaos Knight",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "soft"
+      },
+      {
+        "hero": "Bane",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Muerta",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125988919,
+    "radiant": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Ember Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Enigma",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Jakiro",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lycan",
+        "role": "carry"
+      },
+      {
+        "hero": "Mars",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125988385,
+    "radiant": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Riki",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Broodmother",
+        "role": "mid"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Weaver",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125988331,
+    "radiant": [
+      {
+        "hero": "Drow Ranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Silencer",
+        "role": "mid"
+      },
+      {
+        "hero": "Bristleback",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Windranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Lina",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Tiny",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125988153,
+    "radiant": [
+      {
+        "hero": "Windranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Timbersaw",
+        "role": "offlane"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125987619,
+    "radiant": [
+      {
+        "hero": "Clinkz",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Enchantress",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Dark Seer",
+        "role": "offlane"
+      },
+      {
+        "hero": "Venomancer",
+        "role": "soft"
+      },
+      {
+        "hero": "Snapfire",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125987400,
+    "radiant": [
+      {
+        "hero": "Troll Warlord",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Beastmaster",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "soft"
+      },
+      {
+        "hero": "Magnus",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125987300,
+    "radiant": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Mirana",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Bloodseeker",
+        "role": "carry"
+      },
+      {
+        "hero": "Axe",
+        "role": "mid"
+      },
+      {
+        "hero": "Enigma",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "soft"
+      },
+      {
+        "hero": "Zeus",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125987291,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "mid"
+      },
+      {
+        "hero": "Nature's Prophet",
+        "role": "offlane"
+      },
+      {
+        "hero": "Doom",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Magnus",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125987256,
+    "radiant": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "soft"
+      },
+      {
+        "hero": "Io",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Templar Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Jakiro",
+        "role": "soft"
+      },
+      {
+        "hero": "Silencer",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125987189,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Ursa",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Kez",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125987009,
+    "radiant": [
+      {
+        "hero": "Kez",
+        "role": "carry"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "mid"
+      },
+      {
+        "hero": "Troll Warlord",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Lycan",
+        "role": "mid"
+      },
+      {
+        "hero": "Bristleback",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125986918,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Viper",
+        "role": "offlane"
+      },
+      {
+        "hero": "Clockwerk",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Weaver",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125986371,
+    "radiant": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Alchemist",
+        "role": "mid"
+      },
+      {
+        "hero": "Tiny",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lich",
+        "role": "soft"
+      },
+      {
+        "hero": "Beastmaster",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Morphling",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Phoenix",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125986118,
+    "radiant": [
+      {
+        "hero": "Vengeful Spirit",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Templar Assassin",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125985613,
+    "radiant": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Magnus",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Phoenix",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125985314,
+    "radiant": [
+      {
+        "hero": "Lone Druid",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Beastmaster",
+        "role": "offlane"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Rubick",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125985309,
+    "radiant": [
+      {
+        "hero": "Sand King",
+        "role": "carry"
+      },
+      {
+        "hero": "Medusa",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Clockwerk",
+        "role": "soft"
+      },
+      {
+        "hero": "Drow Ranger",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Windranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "offlane"
+      },
+      {
+        "hero": "Undying",
+        "role": "soft"
+      },
+      {
+        "hero": "Bounty Hunter",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125985081,
+    "radiant": [
+      {
+        "hero": "Sniper",
+        "role": "carry"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "mid"
+      },
+      {
+        "hero": "Razor",
+        "role": "offlane"
+      },
+      {
+        "hero": "Enchantress",
+        "role": "soft"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Silencer",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125985072,
+    "radiant": [
+      {
+        "hero": "Marci",
+        "role": "carry"
+      },
+      {
+        "hero": "Sniper",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Zeus",
+        "role": "soft"
+      },
+      {
+        "hero": "Oracle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Bloodseeker",
+        "role": "carry"
+      },
+      {
+        "hero": "Kez",
+        "role": "mid"
+      },
+      {
+        "hero": "Chaos Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "soft"
+      },
+      {
+        "hero": "Winter Wyvern",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125984710,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Alchemist",
+        "role": "mid"
+      },
+      {
+        "hero": "Centaur Warrunner",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lion",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Kunkka",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125984701,
+    "radiant": [
+      {
+        "hero": "Troll Warlord",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Hoodwink",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Riki",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125984675,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Riki",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Doom",
+        "role": "soft"
+      },
+      {
+        "hero": "Venomancer",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Kunkka",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125984594,
+    "radiant": [
+      {
+        "hero": "Nature's Prophet",
+        "role": "carry"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Slark",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Clinkz",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Ogre Magi",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125984546,
+    "radiant": [
+      {
+        "hero": "Lifestealer",
+        "role": "carry"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Lone Druid",
+        "role": "carry"
+      },
+      {
+        "hero": "Slark",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Disruptor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125984269,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Mars",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Troll Warlord",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125984045,
+    "radiant": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Pudge",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125983660,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Winter Wyvern",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Tiny",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Lycan",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "soft"
+      },
+      {
+        "hero": "Lion",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125983618,
+    "radiant": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Beastmaster",
+        "role": "offlane"
+      },
+      {
+        "hero": "Razor",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Jakiro",
+        "role": "soft"
+      },
+      {
+        "hero": "Batrider",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125983250,
+    "radiant": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Monkey King",
+        "role": "soft"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "offlane"
+      },
+      {
+        "hero": "Weaver",
+        "role": "soft"
+      },
+      {
+        "hero": "Visage",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125983175,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Venomancer",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Arc Warden",
+        "role": "mid"
+      },
+      {
+        "hero": "Slardar",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125982999,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Oracle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Drow Ranger",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Mars",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Techies",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125982827,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Mirana",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Pugna",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Riki",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125982759,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Pudge",
+        "role": "offlane"
+      },
+      {
+        "hero": "Techies",
+        "role": "soft"
+      },
+      {
+        "hero": "Shadow Shaman",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Terrorblade",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Tidehunter",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Witch Doctor",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125982727,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Mars",
+        "role": "mid"
+      },
+      {
+        "hero": "Windranger",
+        "role": "offlane"
+      },
+      {
+        "hero": "Pudge",
+        "role": "soft"
+      },
+      {
+        "hero": "Oracle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125982374,
+    "radiant": [
+      {
+        "hero": "Muerta",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Invoker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Viper",
+        "role": "soft"
+      },
+      {
+        "hero": "Undying",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Silencer",
+        "role": "carry"
+      },
+      {
+        "hero": "Puck",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Keeper of the Light",
+        "role": "soft"
+      },
+      {
+        "hero": "Gyrocopter",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125982054,
+    "radiant": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Zeus",
+        "role": "soft"
+      },
+      {
+        "hero": "Techies",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Faceless Void",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Razor",
+        "role": "offlane"
+      },
+      {
+        "hero": "Gyrocopter",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125981927,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Kunkka",
+        "role": "mid"
+      },
+      {
+        "hero": "Enchantress",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Silencer",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Invoker",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Crystal Maiden",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125980678,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Wraith King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Tusk",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Weaver",
+        "role": "carry"
+      },
+      {
+        "hero": "Batrider",
+        "role": "mid"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Shadow Demon",
+        "role": "soft"
+      },
+      {
+        "hero": "Beastmaster",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125980472,
+    "radiant": [
+      {
+        "hero": "Spectre",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Dragon Knight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Doom",
+        "role": "carry"
+      },
+      {
+        "hero": "Storm Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Grimstroke",
+        "role": "soft"
+      },
+      {
+        "hero": "Dark Willow",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125980402,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Lich",
+        "role": "soft"
+      },
+      {
+        "hero": "Dazzle",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Anti-Mage",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Slark",
+        "role": "soft"
+      },
+      {
+        "hero": "Pudge",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": true
+  },
+  {
+    "match_id": 9125980368,
+    "radiant": [
+      {
+        "hero": "Ursa",
+        "role": "carry"
+      },
+      {
+        "hero": "Shadow Fiend",
+        "role": "mid"
+      },
+      {
+        "hero": "Axe",
+        "role": "offlane"
+      },
+      {
+        "hero": "Spirit Breaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Weaver",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Mirana",
+        "role": "mid"
+      },
+      {
+        "hero": "Omniknight",
+        "role": "offlane"
+      },
+      {
+        "hero": "Windranger",
+        "role": "soft"
+      },
+      {
+        "hero": "Pugna",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125980318,
+    "radiant": [
+      {
+        "hero": "Phantom Assassin",
+        "role": "carry"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "mid"
+      },
+      {
+        "hero": "Lycan",
+        "role": "offlane"
+      },
+      {
+        "hero": "Ringmaster",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Sand King",
+        "role": "offlane"
+      },
+      {
+        "hero": "Zeus",
+        "role": "soft"
+      },
+      {
+        "hero": "Lich",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125979883,
+    "radiant": [
+      {
+        "hero": "Riki",
+        "role": "carry"
+      },
+      {
+        "hero": "Viper",
+        "role": "mid"
+      },
+      {
+        "hero": "Primal Beast",
+        "role": "offlane"
+      },
+      {
+        "hero": "Bounty Hunter",
+        "role": "soft"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Troll Warlord",
+        "role": "carry"
+      },
+      {
+        "hero": "Outworld Destroyer",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Rubick",
+        "role": "soft"
+      },
+      {
+        "hero": "Io",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125979742,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Necrophos",
+        "role": "mid"
+      },
+      {
+        "hero": "Legion Commander",
+        "role": "offlane"
+      },
+      {
+        "hero": "Weaver",
+        "role": "soft"
+      },
+      {
+        "hero": "Skywrath Mage",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Slark",
+        "role": "carry"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "mid"
+      },
+      {
+        "hero": "Troll Warlord",
+        "role": "offlane"
+      },
+      {
+        "hero": "Queen of Pain",
+        "role": "soft"
+      },
+      {
+        "hero": "Nyx Assassin",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125979681,
+    "radiant": [
+      {
+        "hero": "Sven",
+        "role": "carry"
+      },
+      {
+        "hero": "Ember Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Dawnbreaker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Earthshaker",
+        "role": "soft"
+      },
+      {
+        "hero": "Abaddon",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Monkey King",
+        "role": "carry"
+      },
+      {
+        "hero": "Void Spirit",
+        "role": "mid"
+      },
+      {
+        "hero": "Magnus",
+        "role": "offlane"
+      },
+      {
+        "hero": "Venomancer",
+        "role": "soft"
+      },
+      {
+        "hero": "Ancient Apparition",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  },
+  {
+    "match_id": 9125979589,
+    "radiant": [
+      {
+        "hero": "Luna",
+        "role": "carry"
+      },
+      {
+        "hero": "Windranger",
+        "role": "mid"
+      },
+      {
+        "hero": "Doom",
+        "role": "offlane"
+      },
+      {
+        "hero": "Warlock",
+        "role": "soft"
+      },
+      {
+        "hero": "Vengeful Spirit",
+        "role": "hard"
+      }
+    ],
+    "dire": [
+      {
+        "hero": "Phantom Lancer",
+        "role": "carry"
+      },
+      {
+        "hero": "Sand King",
+        "role": "mid"
+      },
+      {
+        "hero": "Night Stalker",
+        "role": "offlane"
+      },
+      {
+        "hero": "Snapfire",
+        "role": "soft"
+      },
+      {
+        "hero": "Mirana",
+        "role": "hard"
+      }
+    ],
+    "radiant_win": false
+  }
+]
