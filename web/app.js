@@ -63,7 +63,7 @@ function writeMeta() {
   const acc = (model.meta.test.accuracy * 100).toFixed(1);
   $("model-meta").textContent = `${n} matches · ${acc}% on held-out games`;
   $("intro-sub").textContent = `Pick five heroes per side. The odds come from a model trained on ${n} public Dota 2 matches`;
-  $("foot").innerHTML = `<p>Draft only. Players decide most games, so the model calls the winner in ${acc}% of matches it hasn't seen. Trained on Archon and above public games, All Pick and Single Draft.</p><p>Hero art from Dota 2 by Valve</p>`;
+  $("foot").innerHTML = `<p>Draft only. Players decide most games, so the model calls the winner in ${acc}% of matches it hasn't seen. Trained on public games of patch ${model.meta.patch || "7.42"}, all ranks, All Pick and Single Draft.</p><p>Hero art from Dota 2 by Valve</p>`;
 }
 
 function team(side, picks = state.picks) {
