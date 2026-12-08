@@ -5,7 +5,7 @@ import requests
 
 API = "https://api.opendota.com/api"
 API_KEY = os.environ.get("OPENDOTA_API_KEY", "")
-START_ID = 9124904622
+START_ID = 9124451478
 OUTPUT_FILE = "opendota_matches.json"
 MAX_CALLS = None            # None = go until the daily limit says stop
 MIN_RANK = 40               # 40 = Archon 0 ... 80 = Immortal (server-side filter)
