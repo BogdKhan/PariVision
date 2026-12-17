@@ -1,0 +1,8 @@
+requests
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+ipykernel
+torch
